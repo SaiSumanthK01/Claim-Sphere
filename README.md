@@ -29,33 +29,3 @@ All demo accounts use the password `ClaimSphere@2026`.
 | Containers and deployment | Docker, Docker Compose, Kubernetes manifests, and Helm |
 | Monitoring and CI | Prometheus, Grafana, and GitHub Actions |
 
-The Vercel instructions below deploy the **frontend demo only**. The backend, database, and AI service are not deployed by that process.
-
-## Run the frontend locally
-
-You need Node.js and npm installed.
-
-```bash
-cd frontend
-npm ci
-npm run dev
-```
-
-Open the local address printed by Vite (usually `http://localhost:5173`).
-
-To run the frontend tests and production build:
-
-```bash
-npm test
-npm run build
-```
-
-## Repository overview
-
-```text
-frontend/       React web application and Vercel configuration
-backend/        Spring Boot services
-ai-service/     FastAPI AI service
-database/       Database migrations
-docker-compose.yml
-```
