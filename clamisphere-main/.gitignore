@@ -1,0 +1,34 @@
+# Build & Dependencies
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+target/
+*.jar
+*.war
+*.ear
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+.vercel/
+*.pem
+*.key
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Runtime Data & Logs
+logs/
+*.log
+storage/
+tmp/
