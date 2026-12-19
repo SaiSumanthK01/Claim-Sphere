@@ -182,7 +182,7 @@ ClaimSphere/
 
 ## Author
 
-**Sunku Karthik**
+**SaiSumanthk**
 
 GitHub: [SaiSumanthK01](https://github.com/SaiSumanthK01)
 
