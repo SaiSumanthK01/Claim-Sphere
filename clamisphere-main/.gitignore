@@ -1,6 +1,7 @@
 # Build & Dependencies
 node_modules/
 frontend/dist/
+frontend/.vite/
 *.tsbuildinfo
 target/
 *.jar

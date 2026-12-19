@@ -33,7 +33,7 @@ These are demo credentials only; never use them for real accounts.
 
 | Area | Technologies |
 | --- | --- |
-| Frontend | React 18, TypeScript, Vite 6, Tailwind CSS 3, React Router, Recharts, Axios, and Lucide React |
+| Frontend | React 18, JavaScript, Vite 6, Tailwind CSS 3, React Router, Recharts, Axios, and Lucide React |
 | Frontend testing and build | Vitest, Testing Library, PostCSS, and Autoprefixer |
 | Backend | Java 21, Spring Boot 3.3, Spring Cloud, Maven, Spring Security, JWT, Spring Data JPA, Flyway, and Springdoc OpenAPI |
 | Database and messaging | PostgreSQL 16 and Apache Kafka 3.8 |
@@ -103,6 +103,33 @@ Vercel's free Hobby plan has eligibility and usage limits; review its current te
 For shared live data, deploy and configure the backend services separately. Then set `VITE_DEMO_MODE` to `false` and set `VITE_API_BASE_URL` to the backend's public HTTPS API URL in Vercel. Configure the backend to allow requests from your Vercel domain and use durable cloud storage for documents.
 
 Any variable beginning with `VITE_` is included in public frontend code. Use these variables only for public configuration, such as an API URL—never put credentials or private keys in them.
+
+## Frontend source structure
+
+The React frontend is written in JavaScript and JSX. Its source is organized by application responsibility and user-facing feature:
+
+```text
+frontend/src/
+├── app/
+│   └── App.jsx                 Routes and application providers
+├── api/                        API client and demo data
+├── components/                 Shared UI components
+├── context/                    Authentication and toast contexts
+├── features/
+│   ├── admin/pages/
+│   ├── auth/pages/
+│   ├── hospital/pages/
+│   ├── notifications/pages/
+│   ├── patient/pages/
+│   └── reviewer/pages/
+├── styles/
+│   └── index.css               Global styles
+├── test/                       Frontend tests and test setup
+├── utils/                      Shared formatting and sorting helpers
+└── main.jsx                    Browser entry point
+```
+
+Keep feature-specific screens in their matching `features/<name>/pages/` directory. Put reusable interface elements in `components/`, cross-feature data access in `api/`, and shared helpers in `utils/`.
 
 ## Repository overview
 
