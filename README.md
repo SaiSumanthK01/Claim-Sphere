@@ -1,5 +1,4 @@
-# ClaimSphere - Healthcare Insurance Claims Management
-
+# ClaimSphere 
 ![Project Status](https://img.shields.io/badge/Project-Demo-success)
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white)
