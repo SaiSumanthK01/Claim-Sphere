@@ -1,31 +1,72 @@
 # ClaimSphere
 
-ClaimSphere is a healthcare insurance claims management demo. It brings patients, hospitals, reviewers, and administrators into one interface to submit, review, and track claims.
+### healthcare insurance claims management platform
 
-## Demo sign-in
+A simple and smart platform to submit, review, manage, and track healthcare insurance claims.
 
-All demo accounts use the password `ClaimSphere@2026`.
+<p align="center">
 
-| Role | Email |
-| --- | --- |
-| Patient | `patient@claimsphere.io` |
-| Patient | `patient.maya@claimsphere.io` |
-| Hospital | `hospital@claimsphere.io` |
-| Hospital | `hospital.valley@claimsphere.io` |
-| Reviewer | `reviewer@claimsphere.io` |
-| Administrator | `admin@claimsphere.io` |
+  **Live Demo:** https://claim-sphere.vercel.app/login
 
-## Technology stack
+</p>
 
-| Area | Technologies |
-| --- | --- |
-| Frontend | React 18, JavaScript, Vite 6, Tailwind CSS 3, React Router, Recharts, Axios, and Lucide React |
-| Frontend testing and build | Vitest, Testing Library, PostCSS, and Autoprefixer |
-| Backend | Java 21, Spring Boot 3.3, Spring Cloud, Maven, Spring Security, JWT, Spring Data JPA, Flyway, and Springdoc OpenAPI |
-| Database and messaging | PostgreSQL 16 and Apache Kafka 3.8 |
-| Document storage | MinIO for local S3-compatible storage; backend dependencies include AWS S3 and Azure Blob SDKs |
-| AI service | Python, FastAPI, Uvicorn, PaddleOCR, PaddlePaddle, Hugging Face Transformers, PyTorch, XGBoost, SHAP, and scikit-learn |
-| AI/data utilities | NumPy, pandas, Joblib, Pillow, PyMuPDF, pytest, and HTTPX |
-| Containers and deployment | Docker, Docker Compose, Kubernetes manifests, and Helm |
-| Monitoring and CI | Prometheus, Grafana, and GitHub Actions |
+---
 
+## about the project
+
+ClaimSphere brings patients, hospitals, reviewers, and administrators together in one platform. It combines full-stack development with AI-powered document processing to simplify insurance claim management.
+
+## key features
+
+| Feature | Description |
+|---|---|
+| Role-based access | Separate dashboards for each user |
+| Claim management | Submit and track insurance claims |
+| Claim review | Review and process submitted claims |
+| Document processing | Upload and process claim documents |
+| AI integration | AI-assisted document analysis |
+| Analytics | Visual reports and claim insights |
+
+## technology stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React, JavaScript, Vite, Tailwind CSS |
+| Backend | Java 21, Spring Boot |
+| Database | PostgreSQL |
+| Messaging | Apache Kafka |
+| AI/ML | Python, FastAPI, XGBoost, Transformers |
+| OCR | PaddleOCR |
+| Explainable AI | SHAP |
+| Deployment | Docker, Kubernetes, Vercel |
+| Monitoring | Prometheus, Grafana |
+| CI/CD | GitHub Actions |
+
+## demo credentials
+
+**password:** `ClaimSphere@2026`
+
+| Role | Demo email |
+|---|---|
+| Patient | patient@claimsphere.io |
+| Hospital | hospital@claimsphere.io |
+| Reviewer | reviewer@claimsphere.io |
+| Administrator | admin@claimsphere.io |
+
+## project structure
+
+```text
+ClaimSphere/
+├── frontend/
+├── backend/
+├── ai-service/
+├── docker/
+├── kubernetes/
+└── README.md
+```
+
+## developed by
+
+**Sai Sumanth K**
+
+[GitHub Profile](https://github.com/SaiSumanthK01)
